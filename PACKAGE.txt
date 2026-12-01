@@ -1,0 +1,7 @@
+D365.OnPrem.McpServer package
+Version : 1.0.0
+Built   : 2026-11-27
+Target  : .NET Framework 4.8
+Tools   : 64
+Entry   : bin\Release\net48\D365.OnPrem.McpServer.exe
+Source  : full source tree included

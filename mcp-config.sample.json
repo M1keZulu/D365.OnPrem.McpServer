@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "d365-crm": {
+      "type": "local",
+      "command": "C:\\Tools\\D365McpServer\\D365.OnPrem.McpServer.exe",
+      "args": [],
+      "env": {
+        "D365_URL": "https://crm.contoso.local/OrgName",
+        "D365_AUTH_TYPE": "AD",
+        "D365_DOMAIN": "CONTOSO",
+        "D365_USERNAME": "crm.customizer",
+        "D365_PASSWORD": "<password>",
+        "D365_DEFAULT_SOLUTION": "MySolution",
+        "D365_READ_ONLY": "false"
+      },
+      "tools": ["*"]
+    }
+  }
+}
